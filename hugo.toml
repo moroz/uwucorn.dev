@@ -1,0 +1,17 @@
+baseURL = "https://uwucorn.dev/"
+defaultContentLanguage = "en"
+title = "uwucorn"
+disableKinds = ["taxonomy", "term", "RSS", "section"]
+
+[params]
+  repository = "https://github.com/moroz/uwucorn"
+
+[languages.en]
+  languageName = "English"
+  languageCode = "en"
+  weight = 1
+
+[languages.fr]
+  languageName = "Français"
+  languageCode = "fr"
+  weight = 2

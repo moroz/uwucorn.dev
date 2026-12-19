@@ -1,0 +1,28 @@
+{
+  "playground": "Playground",
+  "start": "Get started",
+  "repo": "GitHub repository",
+  "try": "Try it out",
+  "copyInstall": "Copy npm install command",
+  "deps": "Zero dependencies",
+  "framework": "Any framework",
+  "hint": "Move your cursor!",
+  "hintTouch": "Tap or drag!",
+  "meet": "Meet uwucorn!",
+  "script": "Script tag",
+  "web": "Web Component",
+  "copyCode": "Copy setup code",
+  "options": "Explore all options",
+  "credit": "Made by",
+  "license": "MIT License",
+  "instructions": [
+    "Install the package and mount the trail once your page has loaded.",
+    "Install the package and register the custom element with your bundler.",
+    "Paste this script into your HTML to load uwucorn from jsDelivr."
+  ],
+  "copied": "Copied!",
+  "manual": "Selected — copy manually",
+  "demo": {
+    "Pile cleared": "Pile cleared"
+  }
+}

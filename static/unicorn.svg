@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 460" stroke="#241e2c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="white">
+  <defs>
+    <path id="spark" d="M0-22Q3-3 17 0Q3 3 0 22Q-3 3-17 0Q-3-3 0-22Z"/>
+    <path id="star" d="M0-22Q3-22 8-8L21-6Q25-5 14 5L12 8Q18 26 10 20L0 14L-12 21Q-17 23-12 7L-22-3Q-25-7-8-8Q-3-23 0-22Z"/>
+  </defs>
+  <!-- Rainbow -->
+  <g stroke="none">
+    <path fill="#ff88bf" d="M11 379Q144 385 270 243L297 305Q173 421 11 379"/>
+    <path fill="#ffcf60" d="M16 388Q150 395 279 256L297 305Q173 421 16 388"/>
+    <path fill="#fff492" d="M26 397Q160 405 282 269L297 305Q173 432 26 397"/>
+    <path fill="#82e6d5" d="M46 406Q178 414 285 281L297 305Q173 432 46 406"/>
+    <path fill="#85ccff" d="M66 415Q194 419 290 294L297 305Q187 439 66 415"/>
+    <path fill="#bc95fa" d="M91 422Q207 423 296 304L307 317Q203 446 91 422"/>
+  </g>
+  <g stroke-width="3.5">
+    <use href="#star" transform="translate(143 115) rotate(-17)" fill="#ffda54"/>
+    <use href="#star" transform="translate(495 290) rotate(16) scale(.8)" fill="#ff90bf"/>
+    <use href="#spark" transform="translate(64 270) scale(.84)" fill="#fff"/>
+    <use href="#spark" transform="translate(255 60) scale(.7)" fill="#ff96cc"/>
+    <use href="#spark" transform="translate(502 74) scale(.7)" fill="#fff"/>
+    <use href="#spark" transform="translate(398 339)" fill="#ffda54"/>
+    <use href="#spark" transform="translate(166 346) scale(.65)"/>
+    <path d="M70 170v16m-8-8h16m457 46v14m-7-7h14M241 405v12m-6-6h12"/>
+    <circle cx="190" cy="161" r="5" fill="#91deff"/><circle cx="446" cy="378" r="4" fill="#ff90bf"/>
+    <circle cx="112" cy="316" r="4" fill="#ffda54"/>
+  </g>
+  <g transform="rotate(-16 320 219)">
+    <!-- Tail -->
+    <path fill="#ad91ff" d="M262 219C194 138 152 234 109 173Q95 204 130 226L99 229C136 292 211 214 245 250Z"/>
+    <path fill="#82ddff" d="M257 240C199 196 168 268 110 243Q144 302 215 233 245 259Z"/>
+    <path fill="#ff8abb" d="M258 219C210 144 153 240 109 173C103 236 191 194 216 218Q233 216 250 235Z"/>
+    <!-- Far hooves -->
+    <path fill="#e2daf6" d="M276 265L238 293C213 311 243 335 261 318L312 277M322 272L376 309C399 320 414 294 394 280L352 246"/>
+    <path fill="#aa90e8" d="M236 295Q240 311 256 322C238 334 218 310 236 295ZM393 280Q376 283 374 308C397 325 417 296 393 280Z"/>
+    <!-- Mane -->
+    <path fill="#af91ff" d="M374 114C284 45 280 150 232 106Q219 142 254 154L226 160Q246 207 314 192L366 171Z"/>
+    <path fill="#ff8abb" d="M370 116C283 42 277 150 232 106C231 180 309 110 335 159Z"/>
+    <path fill="#7adfff" d="M340 156C301 124 284 205 221 174Q232 222 324 205Z"/>
+    <!-- Body -->
+    <path d="M339 148C305 158 322 192 286 193Q225 181 222 234L177 254C150 269 171 300 193 291L245 275Q296 307 354 261L412 250C440 246 436 210 408 211L369 213L378 173Z"/>
+    <path fill="#e5ddfa" stroke="none" d="M191 289L246 273Q297 304 353 259L411 248L409 238L349 245Q290 289 244 259Z"/>
+    <path fill="#b299ed" d="M183 251Q181 275 200 288C166 308 150 263 183 251ZM402 211Q392 233 408 251C440 251 439 207 402 211Z"/>
+    <use href="#star" transform="translate(267 231) rotate(4) scale(.67)" fill="#ffda55"/>
+    <!-- Head -->
+    <path d="M329 140Q298 76 331 87L361 110C408 95 442 122 444 162C485 214 403 246 349 207Q308 197 317 156Z"/>
+    <path fill="#ffb5d7" stroke="none" d="M336 130L325 100Q339 106 348 120"/>
+    <path fill="#ffda54" d="M385 114L440 56Q448 48 445 61L421 131Z"/>
+    <path fill="none" stroke-width="3.5" d="M409 89l21 13m-8-27 14 9"/>
+    <path fill="#ff8abb" d="M311 163C295 124 344 78 394 103Q427 117 431 141Q405 151 383 130Q386 142 394 146Q352 153 351 128Q327 137 311 163Z"/>
+    <path d="M339 117q16-14 40-9" stroke="#ffd0ec" fill="none" stroke-width="6"/>
+    <ellipse cx="371" cy="168" rx="9" ry="12" fill="#241e2c" stroke="none"/>
+    <circle cx="374" cy="164" r="3" stroke="none"/>
+    <ellipse cx="362" cy="186" rx="13" ry="7" stroke="none" fill="#ffabcc"/>
+    <path d="M419 201q8 11 22 5m-6-25 1 1" stroke-width="4" fill="none"/>
+  </g>
+  <!-- Cursor -->
+  <path d="M485 116L552 151 526 158 544 182 527 194 509 169 494 190Z" fill="#241e2c" stroke="white" stroke-width="4"/>
+</svg>

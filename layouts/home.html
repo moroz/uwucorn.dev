@@ -1,0 +1,109 @@
+<!doctype html>
+{{ $copy := index .Site.Data .Lang }}
+<html lang="{{ .Lang }}">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{{ .Title }} — {{ .Site.Title }}</title>
+    <meta name="description" content="{{ .Description }}" />
+    <link rel="canonical" href="{{ .Permalink }}" />
+    {{ range .AllTranslations }}
+    <link rel="alternate" hreflang="{{ .Lang }}" href="{{ .Permalink }}" />
+    {{ end }}
+    <link rel="icon" href="/logo.svg" />
+    {{ $css := resources.Get "style.css" | minify | fingerprint }}
+    <link rel="stylesheet" href="{{ $css.RelPermalink }}" />
+    {{ $js := resources.Get "page.js" | js.Build (dict "format" "esm" "target" "es2022" "minify" true) | fingerprint }}
+    <script type="application/json" id="translations">{{ $copy | jsonify | safeJS }}</script>
+    <script type="module" src="{{ $js.RelPermalink }}"></script>
+  </head>
+  <body id="top">
+    {{ partial "icons.html" . }}
+    <header>
+      <nav class="wrap">
+        <a class="brand" href="#top" aria-label="uwucorn">
+          <svg viewBox="0 0 510 148" aria-hidden="true">
+            <use href="#sticker" />
+          </svg>
+        </a>
+        <a href="#playground">{{ $copy.playground }}</a>
+        <a href="#setup">{{ $copy.start }}</a>
+        {{ range .Translations }}
+        <a class="language" lang="{{ .Lang }}" hreflang="{{ .Lang }}" href="{{ .RelPermalink }}" aria-label="{{ .Language.LanguageName }}">{{ upper .Lang }}</a>
+        {{ end }}
+        <a
+          class="github"
+          href="{{ .Site.Params.repository }}"
+          aria-label="{{ $copy.repo }}"
+          ><svg><use href="#github" /></svg><span>GitHub</span></a
+        >
+      </nav>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="wrap intro">
+          <div>
+            <h1 aria-label="uwucorn">
+              <svg viewBox="0 0 510 148" aria-hidden="true">
+                <use href="#sticker" />
+              </svg>
+            </h1>
+            {{ .Content }}
+            <div class="actions">
+              <a class="button" href="#playground"
+                ><svg><use href="#game" /></svg>{{ $copy.try }}</a
+              >
+              <button data-copy="install" aria-label="{{ $copy.copyInstall }}">
+                <code id="install">npm install uwucorn</code
+                ><svg><use href="#copy" /></svg>
+              </button>
+            </div>
+            <div class="meta">
+              {{ $copy.deps }} <b>✦</b> {{ $copy.framework }} <b>✦</b> MIT
+            </div>
+          </div>
+          <div class="art">
+            <img src="/unicorn.svg" alt="" width="600" height="460" />
+            <div id="hint">
+              <span>{{ $copy.hint }}</span>
+              <svg viewBox="0 0 126 116">
+                <path
+                  d="M5 108C111 107 95 39 69 60S113 112 111 8m-14 17 14-17 10 20"
+                />
+              </svg>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="wrap" id="playground">
+        <h2>
+          <svg><use href="#game" /></svg>{{ $copy.playground }}
+        </h2>
+        <div id="demo"></div>
+      </section>
+      <section class="wrap" id="setup">
+        <h2>{{ $copy.start }}</h2>
+        <p>
+          {{ index $copy.instructions 0 }}
+        </p>
+        <div class="panel example">
+          <div class="tabs">
+            <button aria-pressed="true">JavaScript</button
+            ><button aria-pressed="false">{{ $copy.web }}</button
+            ><button aria-pressed="false">{{ $copy.script }}</button>
+            <button data-copy="snippet" aria-label="{{ $copy.copyCode }}">
+              <svg><use href="#copy" /></svg>
+            </button>
+          </div>
+          <pre><code id="snippet"></code></pre>
+        </div>
+        <a href="{{ .Site.Params.repository }}#options-unicorntrailoptions"
+          >{{ $copy.options }} ↗</a
+        >
+      </section>
+    </main>
+    <footer class="wrap">
+      {{ $copy.credit }} <a href="https://moroz.dev">Karol Moroz</a> · {{ $copy.license }}
+    </footer>
+  </body>
+</html>
