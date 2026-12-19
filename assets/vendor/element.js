@@ -1,6 +1,6 @@
 import { defineUwucornElements } from "./index.js";
 import { UwucornToggleElement, UwucornTrailElement, createUnicornToggle } from "./index.js";
-import { D, G, T, c, m, r, a } from "./trail-B3E7EqTm.js";
+import { D, G, T, c, m, r, a } from "./trail-BmOhwmdi.js";
 import { DEFAULT_PALETTE } from "./palettes.js";
 defineUwucornElements();
 export {

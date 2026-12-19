@@ -1,5 +1,5 @@
-import { r as renderUnicornIconMarkup, m as mountUnicornTrail, d as TOGGLE_BUTTON_STYLES, b as resolveGait } from "./trail-B3E7EqTm.js";
-import { D, G, T, c, a } from "./trail-B3E7EqTm.js";
+import { r as renderUnicornIconMarkup, m as mountUnicornTrail, d as TOGGLE_BUTTON_STYLES, b as resolveGait } from "./trail-BmOhwmdi.js";
+import { D, G, T, c, a } from "./trail-BmOhwmdi.js";
 import { DEFAULT_PALETTE } from "./palettes.js";
 function bindToggleButton(button, trail, options = {}) {
   const {
@@ -153,6 +153,8 @@ function parseTrailOptionsFromElement(el, defaultStorageKey = false, prefix = ""
   if (maxActive !== void 0) options.maxActiveParticles = maxActive;
   const maxSettled = parseNumberAttr(el, attr("max-settled-flakes"));
   if (maxSettled !== void 0) options.maxSettledFlakes = maxSettled;
+  const maxPileHeight = parseNumberAttr(el, attr("max-pile-height"));
+  if (maxPileHeight !== void 0) options.maxPileHeight = maxPileHeight;
   const gallopDuration = parseNumberAttr(el, attr("gallop-duration"));
   if (gallopDuration !== void 0) options.gallopDuration = gallopDuration;
   const followOffsetY = parseNumberAttr(el, attr("follow-offset-y"));
