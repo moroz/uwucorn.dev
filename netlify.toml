@@ -4,3 +4,27 @@
 
 [build.environment]
   HUGO_VERSION = "0.147.9"
+
+[[redirects]]
+  from = "https://www.uwucorn.dev/*"
+  to = "https://uwucorn.dev/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://www.uwucorn.dev/*"
+  to = "https://uwucorn.dev/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://uwucorn.netlify.app/*"
+  to = "https://uwucorn.dev/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://uwucorn.netlify.app/*"
+  to = "https://uwucorn.dev/:splat"
+  status = 301
+  force = true
